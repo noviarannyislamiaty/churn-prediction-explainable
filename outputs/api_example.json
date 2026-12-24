@@ -1,0 +1,63 @@
+{
+  "request": {
+    "customer_id": "BLF-DEMO-01",
+    "tenure_months": 5,
+    "plan": "pro",
+    "contract": "monthly",
+    "seats": 6,
+    "monthly_fee": 138.25,
+    "logins_last_30d": 4,
+    "logins_prev_30d": 31,
+    "days_since_last_login": 19,
+    "features_used": 3,
+    "support_tickets_90d": 2,
+    "failed_payments_90d": 1,
+    "nps_score": 5,
+    "region": "south",
+    "signup_channel": "partner"
+  },
+  "response": {
+    "customer_id": "BLF-DEMO-01",
+    "churn_probability": 0.8558,
+    "risk_band": "high",
+    "threshold": 0.28,
+    "target_for_retention": true,
+    "expected_offer_value_usd": 186.23,
+    "top_reasons": [
+      {
+        "feature": "logins_last_30d",
+        "contribution_logodds": 0.8008,
+        "reason": "low recent usage",
+        "value": 4
+      },
+      {
+        "feature": "failed_payments_90d",
+        "contribution_logodds": 0.5836,
+        "reason": "recent failed payments",
+        "value": 1
+      },
+      {
+        "feature": "tenure_months",
+        "contribution_logodds": 0.44,
+        "reason": "short customer tenure",
+        "value": 5
+      }
+    ],
+    "protective_factors": [
+      {
+        "feature": "plan",
+        "contribution_logodds": -0.0863,
+        "reason": "plan tier associated with loyalty"
+      },
+      {
+        "feature": "signup_channel",
+        "contribution_logodds": -0.007,
+        "reason": "signup channel effect"
+      }
+    ],
+    "recommended_action": "Re-engagement: customer-success call within 48h and usage review.",
+    "explanation_base_logodds": -1.9293,
+    "model": "logistic_regression",
+    "model_version": "1.0.0"
+  }
+}

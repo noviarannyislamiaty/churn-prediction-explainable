@@ -1,0 +1,312 @@
+[
+  {
+    "customer_id": "BLF-11777",
+    "churn_probability": 0.9987,
+    "risk_band": "high",
+    "threshold": 0.28,
+    "target_for_retention": true,
+    "expected_offer_value_usd": 47.25,
+    "top_reasons": [
+      {
+        "feature": "days_since_last_login",
+        "contribution_logodds": 5.9162,
+        "reason": "long time since last login",
+        "value": 74
+      },
+      {
+        "feature": "logins_last_30d",
+        "contribution_logodds": 4.0349,
+        "reason": "low recent usage",
+        "value": 0
+      },
+      {
+        "feature": "features_used",
+        "contribution_logodds": 0.9181,
+        "reason": "few product features adopted",
+        "value": 0
+      }
+    ],
+    "protective_factors": [
+      {
+        "feature": "logins_prev_30d",
+        "contribution_logodds": -3.198,
+        "reason": "previous-month usage level (vs. current month) lowers risk"
+      },
+      {
+        "feature": "support_tickets_90d",
+        "contribution_logodds": -0.1576,
+        "reason": "few support issues"
+      }
+    ],
+    "recommended_action": "Re-engagement: customer-success call within 48h and usage review.",
+    "explanation_base_logodds": -1.9293,
+    "model": "logistic_regression",
+    "model_version": "1.0.0",
+    "actual_churned": 1,
+    "input": {
+      "customer_id": "BLF-11777",
+      "tenure_months": 8,
+      "plan": "basic",
+      "contract": "monthly",
+      "seats": 3,
+      "monthly_fee": 37.7,
+      "logins_last_30d": 0,
+      "logins_prev_30d": 2,
+      "days_since_last_login": 74,
+      "features_used": 0,
+      "support_tickets_90d": 0,
+      "failed_payments_90d": 0,
+      "nps_score": 4,
+      "region": "north",
+      "signup_channel": "sales"
+    }
+  },
+  {
+    "customer_id": "BLF-13526",
+    "churn_probability": 0.9909,
+    "risk_band": "high",
+    "threshold": 0.28,
+    "target_for_retention": true,
+    "expected_offer_value_usd": 311.89,
+    "top_reasons": [
+      {
+        "feature": "days_since_last_login",
+        "contribution_logodds": 3.009,
+        "reason": "long time since last login",
+        "value": 45
+      },
+      {
+        "feature": "failed_payments_90d",
+        "contribution_logodds": 1.2697,
+        "reason": "recent failed payments",
+        "value": 2
+      },
+      {
+        "feature": "logins_last_30d",
+        "contribution_logodds": 0.6848,
+        "reason": "low recent usage",
+        "value": 8
+      }
+    ],
+    "protective_factors": [
+      {
+        "feature": "plan",
+        "contribution_logodds": -0.0854,
+        "reason": "plan tier associated with loyalty"
+      },
+      {
+        "feature": "region",
+        "contribution_logodds": -0.0483,
+        "reason": "region effect"
+      }
+    ],
+    "recommended_action": "Re-engagement: customer-success call within 48h and usage review.",
+    "explanation_base_logodds": -1.9293,
+    "model": "logistic_regression",
+    "model_version": "1.0.0",
+    "actual_churned": 1,
+    "input": {
+      "customer_id": "BLF-13526",
+      "tenure_months": 2,
+      "plan": "pro",
+      "contract": "monthly",
+      "seats": 11,
+      "monthly_fee": 177.75,
+      "logins_last_30d": 8,
+      "logins_prev_30d": 21,
+      "days_since_last_login": 45,
+      "features_used": 2,
+      "support_tickets_90d": 1,
+      "failed_payments_90d": 2,
+      "nps_score": 4,
+      "region": "west",
+      "signup_channel": "paid_ads"
+    }
+  },
+  {
+    "customer_id": "BLF-00834",
+    "churn_probability": 0.1701,
+    "risk_band": "low",
+    "threshold": 0.28,
+    "target_for_retention": false,
+    "expected_offer_value_usd": -103.59,
+    "top_reasons": [
+      {
+        "feature": "logins_last_30d",
+        "contribution_logodds": 0.3507,
+        "reason": "low recent usage",
+        "value": 13
+      },
+      {
+        "feature": "contract",
+        "contribution_logodds": 0.2027,
+        "reason": "month-to-month contract",
+        "value": "monthly"
+      },
+      {
+        "feature": "monthly_fee",
+        "contribution_logodds": 0.1991,
+        "reason": "price level linked to churn",
+        "value": 233.05
+      }
+    ],
+    "protective_factors": [
+      {
+        "feature": "nps_score",
+        "contribution_logodds": -0.2061,
+        "reason": "high satisfaction (NPS)"
+      },
+      {
+        "feature": "tenure_months",
+        "contribution_logodds": -0.1453,
+        "reason": "long customer tenure"
+      }
+    ],
+    "recommended_action": "No retention offer: churn risk is below the profit-optimal threshold. Keep standard nurturing.",
+    "explanation_base_logodds": -1.9293,
+    "model": "logistic_regression",
+    "model_version": "1.0.0",
+    "actual_churned": 0,
+    "input": {
+      "customer_id": "BLF-00834",
+      "tenure_months": 17,
+      "plan": "pro",
+      "contract": "monthly",
+      "seats": 14,
+      "monthly_fee": 233.05,
+      "logins_last_30d": 13,
+      "logins_prev_30d": 26,
+      "days_since_last_login": 3,
+      "features_used": 4,
+      "support_tickets_90d": 1,
+      "failed_payments_90d": 0,
+      "nps_score": 7,
+      "region": "west",
+      "signup_channel": "organic"
+    }
+  },
+  {
+    "customer_id": "BLF-16825",
+    "churn_probability": 0.1122,
+    "risk_band": "low",
+    "threshold": 0.28,
+    "target_for_retention": false,
+    "expected_offer_value_usd": -128.57,
+    "top_reasons": [
+      {
+        "feature": "logins_prev_30d",
+        "contribution_logodds": 0.632,
+        "reason": "previous-month usage level (vs. current month) raises risk",
+        "value": 31
+      },
+      {
+        "feature": "failed_payments_90d",
+        "contribution_logodds": 0.5842,
+        "reason": "recent failed payments",
+        "value": 1
+      },
+      {
+        "feature": "support_tickets_90d",
+        "contribution_logodds": 0.3442,
+        "reason": "many recent support tickets",
+        "value": 2
+      }
+    ],
+    "protective_factors": [
+      {
+        "feature": "logins_last_30d",
+        "contribution_logodds": -1.0491,
+        "reason": "healthy recent usage"
+      },
+      {
+        "feature": "contract",
+        "contribution_logodds": -0.5262,
+        "reason": "annual contract"
+      }
+    ],
+    "recommended_action": "No retention offer: churn risk is below the profit-optimal threshold. Keep standard nurturing.",
+    "explanation_base_logodds": -1.9293,
+    "model": "logistic_regression",
+    "model_version": "1.0.0",
+    "actual_churned": 1,
+    "input": {
+      "customer_id": "BLF-16825",
+      "tenure_months": 39,
+      "plan": "pro",
+      "contract": "annual",
+      "seats": 12,
+      "monthly_fee": 209.35,
+      "logins_last_30d": 39,
+      "logins_prev_30d": 31,
+      "days_since_last_login": 1,
+      "features_used": 6,
+      "support_tickets_90d": 2,
+      "failed_payments_90d": 1,
+      "nps_score": 6,
+      "region": "west",
+      "signup_channel": "organic"
+    }
+  },
+  {
+    "customer_id": "BLF-07584",
+    "churn_probability": 0.0091,
+    "risk_band": "low",
+    "threshold": 0.28,
+    "target_for_retention": false,
+    "expected_offer_value_usd": -88.38,
+    "top_reasons": [
+      {
+        "feature": "logins_prev_30d",
+        "contribution_logodds": 0.6145,
+        "reason": "previous-month usage level (vs. current month) raises risk",
+        "value": 29
+      },
+      {
+        "feature": "support_tickets_90d",
+        "contribution_logodds": 0.0897,
+        "reason": "many recent support tickets",
+        "value": 3
+      },
+      {
+        "feature": "seats",
+        "contribution_logodds": 0.066,
+        "reason": "seat count pattern linked to churn",
+        "value": 2
+      }
+    ],
+    "protective_factors": [
+      {
+        "feature": "logins_last_30d",
+        "contribution_logodds": -1.4706,
+        "reason": "healthy recent usage"
+      },
+      {
+        "feature": "features_used",
+        "contribution_logodds": -0.7767,
+        "reason": "broad feature adoption"
+      }
+    ],
+    "recommended_action": "No retention offer: churn risk is below the profit-optimal threshold. Keep standard nurturing.",
+    "explanation_base_logodds": -1.9293,
+    "model": "logistic_regression",
+    "model_version": "1.0.0",
+    "actual_churned": 0,
+    "input": {
+      "customer_id": "BLF-07584",
+      "tenure_months": 13,
+      "plan": "pro",
+      "contract": "annual",
+      "seats": 2,
+      "monthly_fee": 81.76,
+      "logins_last_30d": 47,
+      "logins_prev_30d": 29,
+      "days_since_last_login": 1,
+      "features_used": 8,
+      "support_tickets_90d": 3,
+      "failed_payments_90d": 0,
+      "nps_score": 9,
+      "region": "north",
+      "signup_channel": "organic"
+    }
+  }
+]

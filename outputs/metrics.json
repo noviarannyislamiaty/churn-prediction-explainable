@@ -1,0 +1,124 @@
+{
+  "n_customers": 20000,
+  "churn_rate": 0.1667,
+  "split": {
+    "train": 12000,
+    "validation": 4000,
+    "test": 4000
+  },
+  "selected_model": "logistic_regression",
+  "selection_rule": "highest mean PR-AUC in stratified 5-fold CV on train",
+  "cv_summary": [
+    {
+      "model": "gradient_boosting",
+      "roc_auc_mean": 0.7584,
+      "roc_auc_std": 0.0111,
+      "pr_auc_mean": 0.4435,
+      "pr_auc_std": 0.0237,
+      "brier_mean": 0.1178,
+      "brier_std": 0.0028
+    },
+    {
+      "model": "logistic_regression",
+      "roc_auc_mean": 0.7734,
+      "roc_auc_std": 0.0099,
+      "pr_auc_mean": 0.4709,
+      "pr_auc_std": 0.0285,
+      "brier_mean": 0.1145,
+      "brier_std": 0.003
+    }
+  ],
+  "test_metrics": {
+    "logistic_regression": {
+      "uncalibrated": {
+        "roc_auc": 0.7920873046824922,
+        "pr_auc": 0.5128784986891792,
+        "brier": 0.10972461414752092
+      },
+      "calibrated_sigmoid": {
+        "roc_auc": 0.7920954014441924,
+        "pr_auc": 0.5129317544030955,
+        "brier": 0.10980810328661991
+      }
+    },
+    "gradient_boosting": {
+      "uncalibrated": {
+        "roc_auc": 0.7787654327651656,
+        "pr_auc": 0.4938897314607993,
+        "brier": 0.11172781160245676
+      },
+      "calibrated_sigmoid": {
+        "roc_auc": 0.7812196512005023,
+        "pr_auc": 0.4924644223368393,
+        "brier": 0.11231123014543397
+      }
+    }
+  },
+  "dgp_oracle_test": {
+    "roc_auc": 0.7900644637177362,
+    "pr_auc": 0.5107390175522302,
+    "brier": 0.10998434230000001
+  },
+  "profit": {
+    "assumptions": {
+      "offer_cost": 25.0,
+      "save_rate": 0.3,
+      "margin": 0.7,
+      "horizon_months": 12.0,
+      "discount_months": 2.0,
+      "accept_rate_nonchurner": 0.4
+    },
+    "threshold_chosen_on_validation": 0.28,
+    "test_customers": 4000,
+    "test_churners": 667,
+    "targeted": 644,
+    "churners_caught": 323,
+    "precision_at_threshold": 0.5015527950310559,
+    "recall_at_threshold": 0.48425787106446777,
+    "profit_model_usd": 77832.49,
+    "profit_no_campaign_usd": 0.0,
+    "profit_target_everyone_usd": -788249.86,
+    "profit_random_same_size_usd": -126908.23,
+    "profit_default_threshold_0_5_usd": 53359.58,
+    "profit_validation_at_chosen_threshold_usd": 84367.07,
+    "profit_value_aware_rule_test_usd": 82522.35,
+    "profit_value_aware_rule_validation_usd": 64250.67,
+    "value_aware_rule_targeted_test": 297,
+    "profit_oracle_true_prob_same_threshold_usd": 85342.5,
+    "best_possible_threshold_on_test": 0.35,
+    "best_possible_profit_on_test_usd": 97089.22
+  },
+  "top_global_features": [
+    {
+      "feature": "logins_last_30d",
+      "importance_mean": 0.1685,
+      "importance_std": 0.0098
+    },
+    {
+      "feature": "logins_prev_30d",
+      "importance_mean": 0.0497,
+      "importance_std": 0.0064
+    },
+    {
+      "feature": "failed_payments_90d",
+      "importance_mean": 0.0483,
+      "importance_std": 0.0033
+    },
+    {
+      "feature": "features_used",
+      "importance_mean": 0.043,
+      "importance_std": 0.0041
+    },
+    {
+      "feature": "contract",
+      "importance_mean": 0.0418,
+      "importance_std": 0.0054
+    },
+    {
+      "feature": "nps_score",
+      "importance_mean": 0.0279,
+      "importance_std": 0.0035
+    }
+  ],
+  "runtime_seconds": 26.8
+}
